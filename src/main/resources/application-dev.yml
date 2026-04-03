@@ -1,0 +1,6 @@
+# Dev profile overrides
+spring:
+  jpa:
+    show-sql: true
+  datasource:
+    url: jdbc:postgresql://localhost:5432/appdb

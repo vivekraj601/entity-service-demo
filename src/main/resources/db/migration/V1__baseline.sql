@@ -1,0 +1,4 @@
+-- Baseline migration (V1).
+-- Add schema changes for your entities in subsequent migrations (V2__, V3__, ...).
+-- Entities extending AuditableEntity expect columns: id (uuid), created_at, updated_at,
+-- created_by, tenant_id, entity_id, entity_type (snake_case via Hibernate naming strategy).
